@@ -1,6 +1,10 @@
 ## Style Guide
 As to not re-invent the wheel, we use the [Airbnb Style Guide](https://github.com/airbnb/javascript) with some slight modifications which can be seen below.
 
+## Formatting
+
+In order eliminate any hastle with different formats, we will use create-react-apps defaults with prettier and eslint to format our changes. VS code will make this easier, and it is recommend you [format on save](https://stackoverflow.com/a/39973431/1143670).
+
 ## Baltimore County Patterns
 
 ### Naming Things
