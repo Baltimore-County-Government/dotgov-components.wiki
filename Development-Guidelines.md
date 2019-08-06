@@ -152,15 +152,23 @@ Note: TODO: add something about grayscale and setting a base gray color. White w
 
 ### Icons
 
-TODO: 
+We have access to [font-awesome](https://fontawesome.com/icons) production icon sets. In most cases the designers will let developers know which icons to use.
 
 ### Margins and Padding
 
-TODO: 
+A baseline number for padding and margin needs to be set, and then an increment of that baseline is used when larger or smaller margins are needed.
+
+Example:
+
+```scss
+$margin-base: 15px;
+$margin-small: $base-margin / 2;
+$margin-large: $base-margin * 2;
+````
 
 ### Typography
 
-TODO: 
+We use google fonts to specify our fonts. They are included via TODO:
 
 ### Organization
 
