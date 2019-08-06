@@ -4,4 +4,4 @@ As to not re-invent the wheel, we use the [Airbnb Style Guide](https://github.co
 
 ## Baltimore County Patterns
 
-TODO
+No patterns currently available.
