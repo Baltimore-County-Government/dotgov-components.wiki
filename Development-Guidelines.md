@@ -10,7 +10,7 @@ This guide provides the Dos and Dont's for development at Baltimore County.
 
 ## Bundling
 
-We will be using [webpack](https://webpack.js.org/) for bundling.
+DRAFT - We will be using [webpack](https://webpack.js.org/) for bundling.
 
 ## JavaScript
 
