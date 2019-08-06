@@ -4,6 +4,8 @@ We encourage the use of the following open source products in our work:
 
 ## CSS
 
+We use [sass](https://sass-lang.com/) as our CSS pre-processor.
+
 ### Layout
 
 - [Bootstrap 4 Grid](https://getbootstrap.com/docs/4.0/layout/grid/)
@@ -13,6 +15,11 @@ We encourage the use of the following open source products in our work:
 - Unit Testing - [Jest](https://jestjs.io/)
 - Integration Testing - [Cypress](https://www.cypress.io/)
 - React Integration Testing - [react-testing-library](https://github.com/testing-library/react-testing-library)
+
+## Javascript
+
+- Autocomplete - POTENTIAL - https://alphagov.github.io/accessible-autocomplete/examples/ potential reuse with react
+- Tabs - POTENTIAL - https://van11y.net/accessible-tab-panel/
 
 ## React
 
