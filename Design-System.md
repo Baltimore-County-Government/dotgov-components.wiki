@@ -22,3 +22,5 @@
   - Html code is available for a user not using React
 - All tests pass
 - All code is committed and submitted to a focused pr
+- No deepscan issues are found as part of the pr
+- **TBD** Better code hub score is 10/10 
