@@ -20,7 +20,7 @@ _Note_: Any small changes will be handled as part of the pull request and not a 
   - **{ComponentName}.md** - the documentation file for the component
 - If the components consists of other smaller components be sure to develop those components first
 - Components must include [PropTypes](https://www.npmjs.com/package/prop-types) for all required fields
-- A markdown file with at least one example of the component rendered and the corresponding `html` someone outside of react can use. This will include any other text provided in the requirements by the web team
+- A markdown file with at least one example of the component rendered and the corresponding `html` someone outside of react can use.
 - [At least one test](#Testing) verifying that the react component will render. If the component is more complicated, it should include more tests to verify functionality using [react-testing-library](https://github.com/testing-library/react-testing-library).
 
 ### Definition of Done
