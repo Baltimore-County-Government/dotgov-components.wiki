@@ -1,5 +1,6 @@
-Available: https://baltimorecounty.github.io/dotgov-components/
-Package: https://www.npmjs.com/package/@baltimorecounty/dotgov-components
+**Available**: https://baltimorecounty.github.io/dotgov-components/
+
+**Package**: https://www.npmjs.com/package/@baltimorecounty/dotgov-components
 
 ## Adding a Component
 
