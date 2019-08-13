@@ -22,10 +22,10 @@ For a given color, 5 shades should be available. You will specify the ratio (per
 **Example**
 ```sass
 $blue: #9999ff; /* Color Identified by the Designer */
-$blue-light: lighten($blue, $color-lightest-ratio)
-$blue-lightest: lighten($blue, $color-lightest-ratio)
-$blue-dark: darken($blue, $color-lightest-ratio)
-$blue-darkest: darken($blue, $color-lightest-ratio)
+$blue-light: lighten($blue, $color-lightest-ratio);
+$blue-lightest: lighten($blue, $color-lightest-ratio);
+$blue-dark: darken($blue, $color-lightest-ratio);
+$blue-darkest: darken($blue, $color-lightest-ratio);
 ```
 
 ### Grayscale
