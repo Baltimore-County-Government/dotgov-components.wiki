@@ -69,5 +69,24 @@ See their docs for an [example](https://testing-library.com/docs/react-testing-l
 
 When a release is created against master the components are pushed to [npm](https://www.npmjs.com/package/@baltimorecounty/dotgov-components) using TravisCI.
 
+To use the React components:
+
+```bash
+npm i @baltimorecounty/dotgov-components
+```
+
+Include the css
+
+```js
+import '@baltimorecounty/dotgov-components/lib/styles/dotgov.min.css';
+```
+
+Access components:
+
+```js
+import { TextInput } from '@baltimorecounty/dotgov-components';
+```
+ 
+
 
 
