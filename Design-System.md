@@ -67,7 +67,7 @@ See their docs for an [example](https://testing-library.com/docs/react-testing-l
 
 ## Using Components
 
-When a release is created against master the components are pushed to [npm] (https://www.npmjs.com/package/@baltimorecounty/dotgov-components).
+When a release is created against master the components are pushed to [npm](https://www.npmjs.com/package/@baltimorecounty/dotgov-components) using TravisCI.
 
 
 
