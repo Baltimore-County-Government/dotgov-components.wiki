@@ -1,4 +1,5 @@
 Available: https://baltimorecounty.github.io/dotgov-components/
+Package: https://www.npmjs.com/package/@baltimorecounty/dotgov-components
 
 ## Adding a Component
 
@@ -62,4 +63,10 @@ describe('Text Input', () => {
 When a component provides anything more than basic functionality we want tests to cover the different ways a user can use that component. We will use [react testing library](https://github.com/testing-library/react-testing-library) to do this.
 
 See their docs for an [example](https://testing-library.com/docs/react-testing-library/example-intro)
+
+## Using Components
+
+When a release is created against master the components are pushed to [npm] (https://www.npmjs.com/package/@baltimorecounty/dotgov-components).
+
+
 
