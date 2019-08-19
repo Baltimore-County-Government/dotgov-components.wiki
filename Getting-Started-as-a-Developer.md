@@ -9,4 +9,3 @@ Review the following guides:
 - [Git Workflow](https://github.com/baltimorecounty/dotgov-components/wiki/Git-Workflow)
 - [Tooling](https://github.com/baltimorecounty/dotgov-components/wiki/Tooling)
 - [Style Guides](https://github.com/baltimorecounty/dotgov-components/wiki/Style-Guides)
-- [Guide for Tracking Work](https://github.com/baltimorecounty/dotgov-components/wiki/Tracking-Work)
