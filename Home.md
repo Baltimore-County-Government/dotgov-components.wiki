@@ -12,7 +12,7 @@ This is intended for designers and developers working on Baltimore County relate
 
 ##  To Bootstrap, or not to Bootstrap
 
-A lot of our projects use Bootstrap, but not all of them. We are choosing to exclude bootstrap to reduce the size and customize our feel. We also have to work around our cms, which makes bootstrap difficult to use at times. Bootstrap has some great stuff, so don't be afraid to use them as inspiration when designing or developing.
+A lot of our projects use Bootstrap, but not all of them. We are choosing to exclude bootstrap (kinda, we are still using their grid and some utilities) to reduce the size of scripts and customize our feel. We also have to work around our cms, which makes bootstrap difficult to use at times. Bootstrap has some great stuff, so don't be afraid to use them as inspiration when designing or developing.
 
 ## How can I use it?
 
