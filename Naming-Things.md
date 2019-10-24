@@ -31,29 +31,38 @@ Often times we will use methods like `document.getElementById`, `document.getEle
 ### Single Element
 
 ```js
-const button = document.getElementById("submit-button"); // bad
+ // bad
+const button = document.getElementById("submit-button");
 
-const submitButton = document.getElementById("submit-button"); // better 
+// better
+const submitButton = document.getElementById("submit-button");
 
-const submitButtonElm = document.getElementById("submit-button"); // better 
+// best
+const submitButtonElm = document.getElementById("submit-button");
 ```
 
 ### HTMLCollection
 
 ```js
-const buttons = document.getElementsByClassName("accordion-button"); // bad
+// bad
+const buttons = document.getElementsByClassName("accordion-button");
 
-const accordionButtons = document.getElementsByClassName("accordion-button"); // better 
+//better
+const accordionButtons = document.getElementsByClassName("accordion-button");
 
-const accordionButtonElms = document.getElementsByClassName("accordion-button"); // better 
+//best
+const accordionButtonElms = document.getElementsByClassName("accordion-button");
 ```
 
 ### NodeList
 
 ```js
-const buttons = document.querySelectorAll(".accordion-button[disabled]"); // bad
+ // bad
+const buttons = document.querySelectorAll(".accordion-button[disabled]");
 
-const disabledAccordionButtons = document.querySelectorAll(".accordion-button[disabled]"); // better 
+// better
+const disabledAccordionButtons = document.querySelectorAll(".accordion-button[disabled]"); 
 
-const disabledAccordionButtonElms = document.querySelectorAll(".accordion-button[disabled]"); // better 
+// best
+const disabledAccordionButtonElms = document.querySelectorAll(".accordion-button[disabled]"); 
 ```
