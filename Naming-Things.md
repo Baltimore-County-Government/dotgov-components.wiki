@@ -8,9 +8,10 @@ Arrays will be described as best as possible, with the suffix of `s` to denote t
 
 ```js
 // okay maybe
-const names = ['Bob', 'Joe', 'John']; // okay maybe
+const names = ['Bob', 'Joe', 'John'];
 
-const petNames = ['Bob', 'Joe', 'John']; // good 
+// good 
+const petNames = ['Bob', 'Joe', 'John'];
 ```
 
 ```js
