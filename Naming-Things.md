@@ -52,7 +52,7 @@ const accordionButtonElms = document.getElementsByClassName("accordion-button");
 ```js
 const buttons = document.querySelectorAll(".accordion-button[disabled]"); // bad
 
-const disabledAccordionButtons = document.querySelectorAll(".accordion-buttonn[disabled]"); // better 
+const disabledAccordionButtons = document.querySelectorAll(".accordion-button[disabled]"); // better 
 
-const disabledAccordionButtonElms = document.querySelectorAll(".accordion-buttonn[disabled]"); // better 
+const disabledAccordionButtonElms = document.querySelectorAll(".accordion-button[disabled]"); // better 
 ```
