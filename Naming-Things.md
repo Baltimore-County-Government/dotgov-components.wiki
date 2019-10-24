@@ -50,9 +50,9 @@ const accordionButtonElms = document.getElementsByClassName("accordion-button");
 ### NodeList
 
 ```js
-const buttons = document.querySelectorAll(".accordion-button"); // bad
+const buttons = document.querySelectorAll(".accordion-button[disabled]"); // bad
 
-const accordionButtons = document.querySelectorAll(".accordion-button"); // better 
+const disabledAccordionButtons = document.querySelectorAll(".accordion-buttonn[disabled]"); // better 
 
-const accordionButtonElms = document.querySelectorAll(".accordion-button"); // better 
+const disabledAccordionButtonElms = document.querySelectorAll(".accordion-buttonn[disabled]"); // better 
 ```
