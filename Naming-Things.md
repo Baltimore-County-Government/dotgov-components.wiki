@@ -1,12 +1,10 @@
 This is where we describe how we name things (hopefully well).
 
-## Collections of Things
-
-### Arrays
+## Arrays
 
 Arrays will be described as best as possible, with the suffix of `s` to denote there are multiple items.
 
-**Example**:
+**Examples**:
 
 ```js
 // okay maybe
@@ -21,4 +19,40 @@ const items = [{ type: 'cat', 'name': 'Bob'}, { type: 'dog', 'name': 'Joe'}, { t
 
 // good
 const pets = [{ type: 'cat', 'name': 'Bob'}, { type: 'dog', 'name': 'Joe'}, { type: 'rhino', 'name': 'John'}] // good
+```
+
+### Working with the DOM
+
+Often times we will use methods like `document.getElementById`, `document.getElementsByClassName` and `document.querySelectorAll` which return an HTMLCollection and NodeList respectively. We use the suffixes `Elm` for a single element and `Elms` for a collection of elements or nodes. This helps us distinguish these collections from arrays and objects.
+
+**Examples**:
+
+#### Single Element
+
+```js
+const button = document.getElementById("submit-button"); // bad
+
+const submitButton = document.getElementById("submit-button"); // better 
+
+const submitButtonElm = document.getElementById("submit-button"); // better 
+```
+
+#### HTMLCollection
+
+```js
+const buttons = document.getElementsByClassName("accordion-button"); // bad
+
+const accordionButtons = document.getElementsByClassName("accordion-button"); // better 
+
+const accordionButtonElms = document.getElementsByClassName("accordion-button"); // better 
+```
+
+#### NodeList
+
+```js
+const buttons = document.querySelectorAll(".accordion-button"); // bad
+
+const accordionButtons = document.querySelectorAll(".accordion-button"); // better 
+
+const accordionButtonElms = document.querySelectorAll(".accordion-button"); // better 
 ```
